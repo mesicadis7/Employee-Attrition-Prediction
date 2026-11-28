@@ -2,8 +2,8 @@
 Predicting employee attrition using Logistic Regression, Decision Trees, and Random Forest classification, along with machine learning.
 
 Contributors:
-Adis Mesic
-Sasha Maric
+Adis Mesic,
+Sasha Maric,
 Rami Rashid
 
 The dataset used in this project is the ‘IBM HR Analytics Employee Attrition’ dataset available on Kaggle. It contains 1470 samples of Employees with 35 variables. 30 of these variables will be used as predictors to forecast Attrition. Out of the 1,470 employees, 1,233 employees stayed and 237 employees left. The target variable here is Attrition.
