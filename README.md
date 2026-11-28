@@ -26,9 +26,9 @@ To analyze this dataset we performed the following steps:
 
 8. Conducting performance analysis of the models with respect to predicted Attrition.
 
-The baseline model accuracy was 84.01% with average precision and recall of 0.00% and 0.00% respectively.
+The baseline model accuracy was 84.01% with precision and recall of 0.00% and 0.00%. The average precision was 15.99%.
 
-Improved results were obtained using Random Forest and Decision Tree Classifiers with accuracy of 83.33% and 82.31% respectively. Precision, recall and F1 score of these models were 47.50%, 40.43% and 43.68% respectively and 43.24% and 34.04% respectively.
+Improved results were obtained using Random Forest and Decision Tree Classifiers with accuracy of 83.33% and 82.31%. Precision, recall and F1 score of these models were 47.50%, 40.43% and 43.68% respectively and 43.24% and 34.04% respectively.
 
 Key Findings:
 
